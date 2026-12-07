@@ -1,9 +1,9 @@
 # 🌱 Smart Irrigation System using Raspberry Pi Pico
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Board-Raspberry%20Pi%20Pico-3A86FF-undefined?style=for-the-badge" alt="Board-Raspberry Pi Pico-3A86FF">
-  <img src="https://img.shields.io/badge/Sensors-DHT11%20%2B%20Soil-2A9D8F-undefined?style=for-the-badge" alt="Sensors-DHT11 %2B Soil-2A9D8F">
-  <img src="https://img.shields.io/badge/Project-Smart%20Irrigation-52B788-undefined?style=for-the-badge" alt="Project-Smart Irrigation-52B788">
+  <img src="https://img.shields.io/badge/Board-Raspberry%20Pi%20Pico-3A86FF?style=for-the-badge" alt="Board-Raspberry Pi Pico-3A86FF">
+  <img src="https://img.shields.io/badge/Sensors-DHT11%20%2B%20Soil-2A9D8F?style=for-the-badge" alt="Sensors-DHT11 %2B Soil-2A9D8F">
+  <img src="https://img.shields.io/badge/Project-Smart%20Irrigation-52B788?style=for-the-badge" alt="Project-Smart Irrigation-52B788">
 </p>
 
 A low-cost, sensor-based Smart Irrigation System designed for efficient agricultural water management using Raspberry Pi Pico (RP2040). This project automates irrigation by monitoring real-time soil moisture, temperature, and humidity while also providing approximate NPK estimation for smarter fertilizer management.
